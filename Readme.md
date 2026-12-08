@@ -30,7 +30,7 @@ The project will be developed in multiple phases. The roadmap will be updated as
 - [x] Set up Express.js application.
 - [x] Configure environment variables.
 - [x] Establish initial Git repository.
-- [ ] Finalize SQL database selection.
+- [ ] Setup Postgres and cloudinary.
 - [ ] Configure database connection.
 - [ ] Establish API architecture and development conventions.
 
